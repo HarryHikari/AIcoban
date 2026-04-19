@@ -1,0 +1,13 @@
+train: D:/AiTest2/database/train/images
+val: D:/AiTest2/database/valid/images
+test: D:/AiTest2/database/test/images
+
+nc: 7
+names: ['awake', 'distracted', 'drowsy', 'head drop', 'phone', 'smoking', 'yawn']
+
+roboflow:
+  workspace: nht-minh-s-workspace
+  project: drowsiness-sgvf2-uim0b
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/nht-minh-s-workspace/drowsiness-sgvf2-uim0buim0b/dataset/1
